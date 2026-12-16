@@ -1,0 +1,497 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-13T10:52:50.632Z",
+  "title": "Design System: Mizan Al-Nakhl (ميزان النخل)",
+  "extensions": {
+    "colorMeta": {
+      "signal-green": {
+        "role": "primary",
+        "displayName": "Signal Oasis Green",
+        "canonical": "oklch(51.5% 0.107 163.5)",
+        "tonalRamp": [
+          "oklch(18% 0.048 163.5)",
+          "oklch(28% 0.075 163.5)",
+          "oklch(38% 0.107 163.5)",
+          "oklch(48% 0.107 163.5)",
+          "oklch(60% 0.107 163.5)",
+          "oklch(74% 0.107 163.5)",
+          "oklch(86% 0.059 163.5)",
+          "oklch(95% 0.027 163.5)"
+        ]
+      },
+      "signal-green-deep": {
+        "role": "primary",
+        "displayName": "Deep Oasis Green",
+        "canonical": "oklch(42.2% 0.087 163.4)",
+        "tonalRamp": [
+          "oklch(18% 0.039 163.4)",
+          "oklch(28% 0.061 163.4)",
+          "oklch(38% 0.087 163.4)",
+          "oklch(48% 0.087 163.4)",
+          "oklch(60% 0.087 163.4)",
+          "oklch(74% 0.087 163.4)",
+          "oklch(86% 0.048 163.4)",
+          "oklch(95% 0.022 163.4)"
+        ]
+      },
+      "signal-green-soft": {
+        "role": "primary",
+        "displayName": "Oasis Tint",
+        "canonical": "oklch(95.5% 0.017 168.5)",
+        "tonalRamp": [
+          "oklch(18% 0.008 168.5)",
+          "oklch(28% 0.012 168.5)",
+          "oklch(38% 0.017 168.5)",
+          "oklch(48% 0.017 168.5)",
+          "oklch(60% 0.017 168.5)",
+          "oklch(74% 0.017 168.5)",
+          "oklch(86% 0.009 168.5)",
+          "oklch(95% 0.004 168.5)"
+        ]
+      },
+      "gantry": {
+        "role": "secondary",
+        "displayName": "Sovereign Slate-Teal",
+        "canonical": "oklch(24.3% 0.028 223.9)",
+        "tonalRamp": [
+          "oklch(18% 0.013 223.9)",
+          "oklch(28% 0.02 223.9)",
+          "oklch(38% 0.028 223.9)",
+          "oklch(48% 0.028 223.9)",
+          "oklch(60% 0.028 223.9)",
+          "oklch(74% 0.028 223.9)",
+          "oklch(86% 0.015 223.9)",
+          "oklch(95% 0.007 223.9)"
+        ]
+      },
+      "gantry-chip": {
+        "role": "secondary",
+        "displayName": "Gantry Slate Chip",
+        "canonical": "oklch(32.6% 0.041 224.2)",
+        "tonalRamp": [
+          "oklch(18% 0.018 224.2)",
+          "oklch(28% 0.029 224.2)",
+          "oklch(38% 0.041 224.2)",
+          "oklch(48% 0.041 224.2)",
+          "oklch(60% 0.041 224.2)",
+          "oklch(74% 0.041 224.2)",
+          "oklch(86% 0.023 224.2)",
+          "oklch(95% 0.01 224.2)"
+        ]
+      },
+      "gantry-border": {
+        "role": "secondary",
+        "displayName": "Gantry Keyline",
+        "canonical": "oklch(40.3% 0.048 225.2)",
+        "tonalRamp": [
+          "oklch(18% 0.022 225.2)",
+          "oklch(28% 0.034 225.2)",
+          "oklch(38% 0.048 225.2)",
+          "oklch(48% 0.048 225.2)",
+          "oklch(60% 0.048 225.2)",
+          "oklch(74% 0.048 225.2)",
+          "oklch(86% 0.026 225.2)",
+          "oklch(95% 0.012 225.2)"
+        ]
+      },
+      "ochre": {
+        "role": "secondary",
+        "displayName": "Desert Ochre",
+        "canonical": "oklch(64.4% 0.136 66.3)",
+        "tonalRamp": [
+          "oklch(18% 0.061 66.3)",
+          "oklch(28% 0.095 66.3)",
+          "oklch(38% 0.136 66.3)",
+          "oklch(48% 0.136 66.3)",
+          "oklch(60% 0.136 66.3)",
+          "oklch(74% 0.136 66.3)",
+          "oklch(86% 0.075 66.3)",
+          "oklch(95% 0.034 66.3)"
+        ]
+      },
+      "ochre-deep": {
+        "role": "secondary",
+        "displayName": "Button Ochre",
+        "canonical": "oklch(54.3% 0.117 65.2)",
+        "tonalRamp": [
+          "oklch(18% 0.053 65.2)",
+          "oklch(28% 0.082 65.2)",
+          "oklch(38% 0.117 65.2)",
+          "oklch(48% 0.117 65.2)",
+          "oklch(60% 0.117 65.2)",
+          "oklch(74% 0.117 65.2)",
+          "oklch(86% 0.064 65.2)",
+          "oklch(95% 0.029 65.2)"
+        ]
+      },
+      "ochre-hover": {
+        "role": "secondary",
+        "displayName": "Deep Ochre Hover",
+        "canonical": "oklch(46.1% 0.099 65.4)",
+        "tonalRamp": [
+          "oklch(18% 0.045 65.4)",
+          "oklch(28% 0.069 65.4)",
+          "oklch(38% 0.099 65.4)",
+          "oklch(48% 0.099 65.4)",
+          "oklch(60% 0.099 65.4)",
+          "oklch(74% 0.099 65.4)",
+          "oklch(86% 0.054 65.4)",
+          "oklch(95% 0.025 65.4)"
+        ]
+      },
+      "ochre-soft": {
+        "role": "secondary",
+        "displayName": "Ochre Tint",
+        "canonical": "oklch(97% 0.021 79.1)",
+        "tonalRamp": [
+          "oklch(18% 0.009 79.1)",
+          "oklch(28% 0.015 79.1)",
+          "oklch(38% 0.021 79.1)",
+          "oklch(48% 0.021 79.1)",
+          "oklch(60% 0.021 79.1)",
+          "oklch(74% 0.021 79.1)",
+          "oklch(86% 0.012 79.1)",
+          "oklch(95% 0.005 79.1)"
+        ]
+      },
+      "alert-red": {
+        "role": "tertiary",
+        "displayName": "Critical Salinity Red",
+        "canonical": "oklch(50% 0.182 29.5)",
+        "tonalRamp": [
+          "oklch(18% 0.082 29.5)",
+          "oklch(28% 0.127 29.5)",
+          "oklch(38% 0.182 29.5)",
+          "oklch(48% 0.182 29.5)",
+          "oklch(60% 0.182 29.5)",
+          "oklch(74% 0.182 29.5)",
+          "oklch(86% 0.1 29.5)",
+          "oklch(95% 0.045 29.5)"
+        ]
+      },
+      "alert-red-soft": {
+        "role": "tertiary",
+        "displayName": "Critical Tint",
+        "canonical": "oklch(97% 0.013 23.2)",
+        "tonalRamp": [
+          "oklch(18% 0.006 23.2)",
+          "oklch(28% 0.009 23.2)",
+          "oklch(38% 0.013 23.2)",
+          "oklch(48% 0.013 23.2)",
+          "oklch(60% 0.013 23.2)",
+          "oklch(74% 0.013 23.2)",
+          "oklch(86% 0.007 23.2)",
+          "oklch(95% 0.003 23.2)"
+        ]
+      },
+      "rain-blue": {
+        "role": "tertiary",
+        "displayName": "Rain Skip Blue",
+        "canonical": "oklch(44.5% 0.098 244.9)",
+        "tonalRamp": [
+          "oklch(18% 0.044 244.9)",
+          "oklch(28% 0.069 244.9)",
+          "oklch(38% 0.098 244.9)",
+          "oklch(48% 0.098 244.9)",
+          "oklch(60% 0.098 244.9)",
+          "oklch(74% 0.098 244.9)",
+          "oklch(86% 0.054 244.9)",
+          "oklch(95% 0.025 244.9)"
+        ]
+      },
+      "rain-blue-soft": {
+        "role": "tertiary",
+        "displayName": "Rain Tint",
+        "canonical": "oklch(95.5% 0.016 239.1)",
+        "tonalRamp": [
+          "oklch(18% 0.007 239.1)",
+          "oklch(28% 0.011 239.1)",
+          "oklch(38% 0.016 239.1)",
+          "oklch(48% 0.016 239.1)",
+          "oklch(60% 0.016 239.1)",
+          "oklch(74% 0.016 239.1)",
+          "oklch(86% 0.009 239.1)",
+          "oklch(95% 0.004 239.1)"
+        ]
+      },
+      "bg": {
+        "role": "neutral",
+        "displayName": "Alabaster Daylight",
+        "canonical": "oklch(97.5% 0.003 128.5)",
+        "tonalRamp": [
+          "oklch(18% 0.001 128.5)",
+          "oklch(28% 0.002 128.5)",
+          "oklch(38% 0.003 128.5)",
+          "oklch(48% 0.003 128.5)",
+          "oklch(60% 0.003 128.5)",
+          "oklch(74% 0.003 128.5)",
+          "oklch(86% 0.002 128.5)",
+          "oklch(95% 0.001 128.5)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Enamel Board",
+        "canonical": "oklch(100% 0 0)",
+        "tonalRamp": [
+          "oklch(18% 0 0)",
+          "oklch(28% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(48% 0 0)",
+          "oklch(60% 0 0)",
+          "oklch(74% 0 0)",
+          "oklch(86% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "surface-tinted": {
+        "role": "neutral",
+        "displayName": "Tinted Chalk",
+        "canonical": "oklch(95.7% 0.006 153.8)",
+        "tonalRamp": [
+          "oklch(18% 0.003 153.8)",
+          "oklch(28% 0.004 153.8)",
+          "oklch(38% 0.006 153.8)",
+          "oklch(48% 0.006 153.8)",
+          "oklch(60% 0.006 153.8)",
+          "oklch(74% 0.006 153.8)",
+          "oklch(86% 0.003 153.8)",
+          "oklch(95% 0.002 153.8)"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Secondary Slate Ink",
+        "canonical": "oklch(45% 0.029 223.2)",
+        "tonalRamp": [
+          "oklch(18% 0.013 223.2)",
+          "oklch(28% 0.02 223.2)",
+          "oklch(38% 0.029 223.2)",
+          "oklch(48% 0.029 223.2)",
+          "oklch(60% 0.029 223.2)",
+          "oklch(74% 0.029 223.2)",
+          "oklch(86% 0.016 223.2)",
+          "oklch(95% 0.007 223.2)"
+        ]
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Enamel Keyline",
+        "canonical": "oklch(87.4% 0.011 167.8)",
+        "tonalRamp": [
+          "oklch(18% 0.005 167.8)",
+          "oklch(28% 0.008 167.8)",
+          "oklch(38% 0.011 167.8)",
+          "oklch(48% 0.011 167.8)",
+          "oklch(60% 0.011 167.8)",
+          "oklch(74% 0.011 167.8)",
+          "oklch(86% 0.006 167.8)",
+          "oklch(95% 0.003 167.8)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero pump minutes readout inside the Signal-Green Decision Sign Board."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Bilingual gantry brand title and secondary sign stat figures."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Enameled board section headings and backtest metric totals."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Primary operational copy, advisory strips, and methodology citations."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Form field labels, gantry chips, table headers, and schedule status pills."
+      }
+    },
+    "shadows": [
+      {
+        "name": "board-low",
+        "value": "0 2px 8px rgba(16, 35, 42, 0.06)",
+        "purpose": "Subtle ambient daylight separation for .board, .farm-summary-bar, and .sign-hero."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-signage",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Decisive deceleration curve (--ease) for button, input, tab, and notice transitions."
+      },
+      {
+        "name": "duration-control",
+        "value": "160ms",
+        "purpose": "Hover and border/background transitions on buttons, tabs, and form controls."
+      },
+      {
+        "name": "duration-notice",
+        "value": "180ms",
+        "purpose": "State transitions on agronomic notice strips when salinity band changes."
+      },
+      {
+        "name": "duration-press",
+        "value": "120ms",
+        "purpose": "Tactile active button press feedback (translateY(1px))."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact-workspace",
+        "value": "1080px"
+      },
+      {
+        "name": "mobile-split",
+        "value": "720px"
+      },
+      {
+        "name": "small-phone",
+        "value": "480px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary agronomic commit action such as saving weekly field EC log entries or pilot test reports.",
+      "html": "<button type=\"button\" class=\"ds-btn ds-btn-primary\">Save Weekly Reading</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem; min-height: 44px; padding: 0.5rem 0.95rem; border-radius: 6px; border: 1px solid transparent; font-family: 'Alexandria', system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif; font-size: 0.88rem; font-weight: 600; cursor: pointer; text-decoration: none; transition: background-color 160ms cubic-bezier(0.22, 1, 0.36, 1), border-color 160ms cubic-bezier(0.22, 1, 0.36, 1), transform 120ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-btn-primary { background: var(--signal-green, #0e7a56); color: #ffffff; } .ds-btn-primary:hover { background: var(--signal-green-deep, #0a5c40); } .ds-btn-primary:active { transform: translateY(1px); } .ds-btn-primary:focus-visible { outline: 2px solid var(--ochre, #c47a18); outline-offset: 2px; } .ds-btn-primary:disabled { opacity: 0.55; cursor: not-allowed; }"
+    },
+    {
+      "name": "Ochre Dispatch Button",
+      "kind": "button",
+      "refersTo": "button-ochre",
+      "description": "High-visibility WCAG AA ochre button for 1-tap WhatsApp foreman dispatch and bilingual toggle.",
+      "html": "<a href=\"#dispatch\" class=\"ds-btn ds-btn-ochre\"><svg viewBox=\"0 0 20 20\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M17 3 9.5 10.5M17 3l-5 14-2.5-6.5L3 8l14-5Z\"/></svg><span>Send via WhatsApp</span></a>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem; min-height: 44px; padding: 0.5rem 0.95rem; border-radius: 6px; border: 1px solid transparent; font-family: 'Alexandria', system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif; font-size: 0.88rem; font-weight: 600; cursor: pointer; text-decoration: none; transition: background-color 160ms cubic-bezier(0.22, 1, 0.36, 1), border-color 160ms cubic-bezier(0.22, 1, 0.36, 1), transform 120ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-btn-ochre { background: var(--ochre-deep, #9d5f0e); color: #ffffff; } .ds-btn-ochre:hover { background: var(--ochre-hover, #7d4b0a); } .ds-btn-ochre:active { transform: translateY(1px); } .ds-btn-ochre:focus-visible { outline: 2px solid var(--ochre, #c47a18); outline-offset: 2px; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Neutral chalk action button for copying messages, exporting CSV logs, and toggling farm setup.",
+      "html": "<button type=\"button\" class=\"ds-btn ds-btn-secondary\">Copy Message</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem; min-height: 44px; padding: 0.5rem 0.95rem; border-radius: 6px; font-family: 'Alexandria', system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif; font-size: 0.88rem; font-weight: 600; cursor: pointer; transition: background-color 160ms cubic-bezier(0.22, 1, 0.36, 1), transform 120ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-btn-secondary { background: var(--surface-tinted, #eef2ef); color: var(--ink, #10232a); border: 1px solid var(--border, #cfd8d4); } .ds-btn-secondary:hover { background: #e1e9e4; } .ds-btn-secondary:active { transform: translateY(1px); } .ds-btn-secondary:focus-visible { outline: 2px solid var(--ochre, #c47a18); outline-offset: 2px; }"
+    },
+    {
+      "name": "Gantry Ghost Button",
+      "kind": "button",
+      "refersTo": "button-gantry-ghost",
+      "description": "Recessed slate button placed inside the dark #10232A gantry header for jumping to the Pilot Report.",
+      "html": "<div class=\"ds-gantry-wrap\"><button type=\"button\" class=\"ds-btn ds-btn-gantry-ghost\">Pilot Test Report</button></div>",
+      "css": ".ds-gantry-wrap { background: var(--gantry, #10232a); padding: 0.75rem 1rem; border-bottom: 4px solid var(--ochre, #c47a18); display: inline-flex; } .ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem; min-height: 44px; padding: 0.5rem 0.95rem; border-radius: 6px; font-family: 'Alexandria', system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif; font-size: 0.88rem; font-weight: 600; cursor: pointer; transition: background-color 160ms cubic-bezier(0.22, 1, 0.36, 1), transform 120ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-btn-gantry-ghost { background: var(--gantry-chip, #1b3944); color: #ffffff; border: 1px solid var(--gantry-border, #2a4e5c); } .ds-btn-gantry-ghost:hover { background: #234957; } .ds-btn-gantry-ghost:active { transform: translateY(1px); } .ds-btn-gantry-ghost:focus-visible { outline: 2px solid var(--ochre, #c47a18); outline-offset: 2px; }"
+    },
+    {
+      "name": "Form Input",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "High-contrast 44px numeric or text input used in farm configuration, field EC logs, and pilot forms.",
+      "html": "<div class=\"ds-field\"><label class=\"ds-label\" for=\"ds-ec\">Well Water Salinity</label><input id=\"ds-ec\" class=\"ds-input\" type=\"number\" step=\"0.1\" value=\"12.5\" /></div>",
+      "css": ".ds-field { display: grid; gap: 0.35rem; font-family: 'Alexandria', system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif; } .ds-label { font-size: 0.84rem; font-weight: 600; color: var(--ink, #10232a); } .ds-input { width: 100%; min-height: 44px; padding: 0.5rem 0.7rem; border: 1px solid #b8c4bf; border-radius: 6px; background: #ffffff; color: var(--ink, #10232a); caret-color: var(--signal-green, #0e7a56); font-family: inherit; font-size: 0.92rem; font-variant-numeric: tabular-nums; transition: border-color 160ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-input:hover { border-color: var(--gantry, #10232a); } .ds-input:focus-visible { outline: 2px solid var(--ochre, #c47a18); outline-offset: 2px; } .ds-input:active { border-color: var(--signal-green, #0e7a56); }"
+    },
+    {
+      "name": "Inline Tab Bar",
+      "kind": "nav",
+      "refersTo": "tab-button",
+      "description": "Non-modal inline workspace switcher separating 12-Month Backtest, Field EC Log, and Pilot Report.",
+      "html": "<div class=\"ds-tabs-bar\" role=\"tablist\"><button type=\"button\" role=\"tab\" aria-selected=\"true\" class=\"ds-tab-btn ds-active\">12-Month Liwa Backtest</button><button type=\"button\" role=\"tab\" aria-selected=\"false\" class=\"ds-tab-btn\">Field EC Log</button><button type=\"button\" role=\"tab\" aria-selected=\"false\" class=\"ds-tab-btn\">Pilot Test Report</button></div>",
+      "css": ".ds-tabs-bar { display: flex; flex-wrap: wrap; gap: 0.5rem; border-bottom: 1px solid var(--border, #cfd8d4); padding-bottom: 0.75rem; font-family: 'Alexandria', system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif; } .ds-tab-btn { min-height: 44px; padding: 0.45rem 0.95rem; border-radius: 6px; border: 1px solid var(--border, #cfd8d4); background: var(--surface-tinted, #eef2ef); color: var(--ink, #10232a); font-family: inherit; font-size: 0.88rem; font-weight: 600; cursor: pointer; transition: background-color 160ms cubic-bezier(0.22, 1, 0.36, 1), color 160ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-tab-btn:hover { background: #e2eae5; } .ds-tab-btn:active { transform: translateY(1px); } .ds-tab-btn:focus-visible { outline: 2px solid var(--ochre, #c47a18); outline-offset: 2px; } .ds-tab-btn.ds-active { background: var(--gantry, #10232a); color: #ffffff; border-color: var(--gantry, #10232a); }"
+    },
+    {
+      "name": "Schedule Action Badges",
+      "kind": "chip",
+      "refersTo": "badge-normal",
+      "description": "999px status pills marking daily agronomic actions: Standard, Day-7 Salt Flush (+20%), and Rain Skip.",
+      "html": "<div class=\"ds-badge-row\"><span class=\"ds-badge ds-badge-normal\">Normal</span><span class=\"ds-badge ds-badge-flush\">Day-7 Salt Flush +20%</span><span class=\"ds-badge ds-badge-rain\">Rain Skip</span></div>",
+      "css": ".ds-badge-row { display: flex; flex-wrap: wrap; gap: 0.5rem; font-family: 'Alexandria', system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif; } .ds-badge { display: inline-flex; align-items: center; gap: 0.3rem; padding: 0.2rem 0.55rem; border-radius: 999px; font-size: 0.75rem; font-weight: 700; } .ds-badge-normal { background: var(--signal-green-soft, #e6f4ee); color: var(--signal-green-deep, #0a5c40); } .ds-badge-flush { background: #f8dfb9; color: #6b3f08; } .ds-badge-rain { background: #d9ebf8; color: var(--rain-blue, #185886); }"
+    },
+    {
+      "name": "Enamel Board Card",
+      "kind": "card",
+      "refersTo": "board-card",
+      "description": "Standard alabaster-white enameled board with 1px perimeter keyline and low ambient shadow.",
+      "html": "<section class=\"ds-board\"><div class=\"ds-board-header\"><h2>7-Day Irrigation Schedule</h2><p class=\"ds-muted\">Adjusted daily from Open-Meteo FAO-56 ET0 and Liwa salinity.</p></div></section>",
+      "css": ".ds-board { background: var(--surface, #ffffff); border: 1px solid var(--border, #cfd8d4); border-radius: 8px; padding: 1rem; box-shadow: 0 2px 8px rgba(16, 35, 42, 0.06); display: grid; gap: 0.75rem; font-family: 'Alexandria', system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif; } .ds-board-header h2 { margin: 0; font-size: 1.05rem; font-weight: 700; color: var(--ink, #10232a); } .ds-muted { margin: 0; color: var(--ink-muted, #445961); font-size: 0.86rem; }"
+    },
+    {
+      "name": "Decision Sign Board",
+      "kind": "custom",
+      "refersTo": "decision-sign-hero",
+      "description": "Signature Signal Oasis Green highway sign displaying today's pump minutes, weekly savings, and salinity band.",
+      "html": "<section class=\"ds-sign-hero\"><div class=\"ds-sign-primary\"><span class=\"ds-sign-label\">Today's Pump Target</span><strong class=\"ds-sign-value\">42 min</strong><span class=\"ds-sign-sub\">vs. 90 min fixed timer</span></div><div class=\"ds-sign-metrics\"><div class=\"ds-sign-stat\"><span class=\"ds-sign-stat-label\">Weekly Water Saved</span><strong class=\"ds-sign-stat-value\">+48.6 m3 (53%)</strong><span class=\"ds-sign-stat-sub\">Aquifer conserved</span></div><div class=\"ds-sign-stat\"><span class=\"ds-sign-stat-label\">Root-Zone Status</span><strong class=\"ds-sign-stat-value\">Optimal</strong><span class=\"ds-sign-stat-sub\">ECe 8.4 dS/m · 98% Khalas</span></div></div></section>",
+      "css": ".ds-sign-hero { background: var(--signal-green, #0e7a56); color: #ffffff; border: 1px solid var(--signal-green-deep, #0a5c40); border-radius: 8px; padding: 1rem 1.25rem; box-shadow: 0 2px 8px rgba(16, 35, 42, 0.06); display: grid; grid-template-columns: 1.1fr 1fr; gap: 1rem; align-items: center; font-family: 'Alexandria', system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif; font-variant-numeric: tabular-nums; } .ds-sign-primary { display: grid; gap: 0.15rem; } .ds-sign-label { font-size: 0.86rem; font-weight: 600; color: #dcf2e9; } .ds-sign-value { font-size: 2.75rem; font-weight: 700; line-height: 1.05; letter-spacing: -0.02em; } .ds-sign-sub { font-size: 0.9rem; color: #e4f6ef; } .ds-sign-metrics { display: grid; grid-template-columns: 1fr 1fr; gap: 0.85rem; } .ds-sign-stat { background: rgba(16, 35, 42, 0.22); border: 1px solid rgba(255, 255, 255, 0.22); border-radius: 6px; padding: 0.8rem 0.9rem; display: grid; gap: 0.2rem; } .ds-sign-stat-label { font-size: 0.8rem; color: #dcf2e9; font-weight: 600; } .ds-sign-stat-value { font-size: 1.25rem; font-weight: 700; line-height: 1.25; } .ds-sign-stat-sub { font-size: 0.8rem; color: #e4f6ef; }"
+    },
+    {
+      "name": "Agronomic Notice Strip",
+      "kind": "custom",
+      "refersTo": "notice-strip",
+      "description": "Full-perimeter bordered advisory strip communicating seasonal conservation, under-irrigation, or critical EC spikes.",
+      "html": "<div class=\"ds-notice-strip\"><svg class=\"ds-notice-icon\" viewBox=\"0 0 20 20\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"10\" cy=\"10\" r=\"8\"/><path d=\"M10 6.5v4.5M10 13.8h.01\"/></svg><p class=\"ds-notice-text\">Mezaira'a winter ET0 averages 3.7 mm/day; reducing runtime from 90 min to 42 min preserves fossil groundwater.</p></div>",
+      "css": ".ds-notice-strip { display: flex; align-items: flex-start; gap: 0.65rem; padding: 0.85rem 1rem; border-radius: 8px; border: 1px solid #a8d4c2; background: var(--signal-green-soft, #e6f4ee); color: #0b4a34; font-family: 'Alexandria', system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif; font-size: 0.9rem; font-weight: 500; transition: background-color 180ms cubic-bezier(0.22, 1, 0.36, 1), border-color 180ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-notice-icon { flex-shrink: 0; margin-top: 2px; } .ds-notice-text { margin: 0; max-width: 72ch; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Civic Oasis Signage",
+    "overview": "Mizan Al-Nakhl draws its visual discipline from Abu Dhabi highway gantries and Liwa oasis wayfinding boards—enameled steel plates engineered to stay legible at 100 km/h and under harsh midday desert glare. Every surface is built for rapid operational scanning: a sovereign slate-teal top gantry establishes place and live weather telemetry, a dominant signal-green decision board states today's exact pump target and aquifer savings above the fold, and crisp alabaster data boards hold the 7-day schedule, foreman WhatsApp dispatch, and agronomic audit tools without modal interruption.\n\nThis system explicitly rejects generic SaaS dashboard styling, low-contrast pastel cards that wash out in UAE sunlight, decorative gradients, one-sided accent border bars, emoji chrome, and asymmetric physical CSS that breaks when switching between English LTR and Arabic RTL. Every color, keyline, and spacing unit serves sunlit legibility and instant bilingual comprehension.",
+    "keyCharacteristics": [
+      "**Sun-Crisp Alabaster & Enamel Contrast:** High-luminance matte alabaster ground (`#F6F7F5`) and pure white boards (`#FFFFFF`) framed by `1px` keylines (`#CFD8D4`) against deep slate-teal ink (`#10232A`).",
+      "**Sovereign Bilingual Gantry:** Full-width `#10232A` header anchored by a `4px` desert-ochre bottom rule (`#C47A18`), carrying identity, Open-Meteo status chip, Pilot Report shortcut, and `العربية / EN` toggle.",
+      "**Hero Decision Sign:** Dominant Signal Oasis Green board (`#0E7A56`) displaying today's pump minutes (`2.75rem`, `tabular-nums`), weekly `m³` savings, and root-zone cultivar salinity status.",
+      "**Logical-Property Bilingual Parity:** Self-hosted `Alexandria` across Arabic and Latin subsets paired with CSS logical properties (`margin-inline`, `padding-inline-start`, `text-align: start/end`) for lossless LTR/RTL mirroring."
+    ],
+    "rules": [
+      {
+        "name": "The Sunlight Contrast Rule",
+        "body": "Every interactive text label, table readout, and status badge must clear WCAG AA (`>= 4.5:1` normal text, `>= 3:1` large display figures) against its surface; bright ochre (`#C47A18`) is restricted to structural lines, chart bars, and focus rings, while white-text ochre buttons must use darkened Button Ochre (`#9D5F0E`).",
+        "section": "colors"
+      },
+      {
+        "name": "The No-Gradient Enamel Rule",
+        "body": "Boards, gantry headers, and decision signs use flat solid enamel fills and `1px` perimeter keylines—never linear gradients, glassmorphism blurs, or glossy overlays that glare outdoors.",
+        "section": "colors"
+      },
+      {
+        "name": "The Dual-Ochre Hierarchy Rule",
+        "body": "Reserve Signal Oasis Green (`#0E7A56`) for recommended irrigation targets and agronomic savings, and reserve Ochre (`#9D5F0E` / `#C47A18`) for human dispatch actions, language switching, and Day-7 salt-flush interventions.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Parity Rule",
+        "body": "Every numeric pump minute, volume (`m³` / `L`), EC/ppm reading, temperature, and schedule cell must declare `font-variant-numeric: tabular-nums` (`.tabular` or `.data-table`) so live adjustments never cause horizontal jitter in LTR or RTL tables.",
+        "section": "typography"
+      },
+      {
+        "name": "The Keyline-Over-Shadow Rule",
+        "body": "Rely on `1px solid` borders (`#CFD8D4` on light boards, `#0A5C40` on the signal sign, `rgba(255, 255, 255, 0.22)` on recessed hero stat cells) to define component boundaries in bright sunlight; never stack deeper box-shadows or blurred glow effects on cards, inputs, or buttons.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Full-Perimeter Keyline Rule",
+        "body": "Every framed notice strip, board, metric cell, and status chip carries a uniform `1px` perimeter border around all four sides—never use thick one-sided (`border-left` / `border-inline-start`) accent stripes that create visual clutter or asymmetry in RTL/LTR layouts.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "**Do** keep today's pump target (`min/day`), weekly `m³` savings, and root-zone cultivar salinity status inside the dominant `#0E7A56` Signal-Green Decision Sign above the fold.",
+      "**Do** use Button Ochre (`#9D5F0E`, hover `#7D4B0A`) for white-text dispatch buttons so outdoor contrast stays above `4.5:1`.",
+      "**Do** enforce `44px` minimum height on all buttons, segmented controls, tabs, and form inputs, and `2px solid #C47A18` (`outline-offset: 2px`) on `:focus-visible`.",
+      "**Do** apply `font-variant-numeric: tabular-nums` and CSS logical properties (`margin-inline`, `padding-inline-start`, `text-align: start/end`) on all numeric tables and layouts for seamless Arabic RTL and English LTR switching.",
+      "**Do** wrap notice strips, boards, and metric cells in uniform `1px` perimeter borders (`#CFD8D4`, `#A8D4C2`, `#E2B97E`, `#EAABA5`)."
+    ],
+    "donts": [
+      "**Don't** place white text on bright Desert Ochre (`#C47A18`) or use washed-out pastel ink on `#F6F7F5` / `#FFFFFF` boards.",
+      "**Don't** introduce decorative gradients, blur/glassmorphism panels, emoji status icons, or one-sided accent border bars (`border-left` / `border-inline-start`).",
+      "**Don't** hide secondary tools (12-Month Backtest, Field EC Log, Pilot Report) behind blocking modals; render them inline inside `.tabs-bar` / `.tab-panel`.",
+      "**Don't** hardcode physical `left` / `right` spacing or alignment in CSS rules that must mirror under `dir=\"rtl\"`.",
+      "**Don't** omit `@media (prefers-reduced-motion: reduce)` safeguards (`transition-duration: 0.01ms !important`) on interactive state transitions."
+    ]
+  }
+}
